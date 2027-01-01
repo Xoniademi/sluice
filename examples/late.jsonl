@@ -1,0 +1,8 @@
+{"send":{"type":"start","session_id":"s","app_id":"demo","user_id":"user","tracks":[{"id":"a","message_type":"response"}]}}
+{"receive":{"type":"ready","session_id":"s"}}
+{"send":{"type":"text","track":"a","text":"Plan 🐇"}}
+{"receive":{"type":"verdict","track":"a","correlation_id":"one","range_chars":{"start":0,"end":6},"action":"","detections":[],"billed":true}}
+{"send":{"type":"text","track":"a","text":" B","turn_end":true}}
+{"send":{"type":"stop"}}
+{"receive":{"type":"verdict","track":"a","correlation_id":"one","range_chars":{"start":6,"end":8},"action":"BLOCK","detections":[{"type":"demo","score":1}],"billed":true}}
+{"receive":{"type":"closed","reason":"client_stop","evaluations":2}}
