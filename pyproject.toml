@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sluice-turns"
+version = "1.0.0"
+description = "Turn-atomic release and exposure accounting for WonderFence streams"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Xoniademi"}]
+dependencies = []
+
+[project.scripts]
+sluice-turns = "sluice_turns.__main__:main"
+
+[tool.setuptools]
+packages = ["sluice_turns"]
